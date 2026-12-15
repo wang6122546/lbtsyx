@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>态势一张图</title>
+<style>
+  html, body { margin: 0; min-height: 100%; background: #060e24; }
+  body { min-height: 100vh; display: grid; place-items: center; }
+  .dashboard {
+    position: relative;
+    width: min(100vw, calc(100vh * 1886 / 869));
+    aspect-ratio: 1886 / 869;
+    background: url('态势一张图.png') center / 100% 100%;
+  }
+  .left-panel {
+    position: absolute;
+    left: 1.326%; top: 10.702%; width: 24.815%; height: 86.421%;
+    background: linear-gradient(180deg, #0a1532, #070f26);
+  }
+  .fragment {
+    position: absolute;
+    background-image: url('态势一张图.png');
+    background-repeat: no-repeat;
+  }
+  .score-title { inset: 0 0 auto; height: 4.927%; background-size: 403% 2348.65%; background-position: 1.763% 11.178%; }
+  .score {
+    left: 30.77%; top: 8%; width: 38.46%; height: 23.97%;
+    background-size: 1047.78% 482.78%; background-position: 3.283% 19.158%;
+    border-radius: 50%;
+  }
+  .risk {
+    position: absolute;
+    inset: 36% 0 0;
+    background: linear-gradient(160deg, #0d1c3f, #09132e);
+  }
+  .risk-title {
+    inset: 0 0 auto;
+    height: 7.49%;
+    background-size: 403% 2413.89%; background-position: 1.763% 76.23%;
+  }
+  .risk-list {
+    inset: 20% 0 auto;
+    height: 35.79%;
+    background-size: 403% 505.23%; background-position: 1.763% 96.41%;
+  }
+</style>
+</head>
+<body>
+<main class="dashboard" aria-label="广投新材料安全管理平台驾驶舱">
+  <section class="left-panel" aria-label="安全指数分布和风险因子">
+    <div class="fragment score-title" aria-label="安全指数分布"></div>
+    <div class="fragment score" aria-label="平均分 19，危险"></div>
+    <section class="risk" aria-label="风险因子 TOP5">
+      <div class="fragment risk-title"></div>
+      <div class="fragment risk-list"></div>
+    </section>
+  </section>
+</main>
+</body>
+</html>
